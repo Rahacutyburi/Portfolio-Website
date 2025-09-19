@@ -1,0 +1,40 @@
+<html>
+    <head>
+      <style>
+        img {
+           height: 250px; 
+        }
+        button {
+            background-color: rgba(213, 4, 255, 0.479);
+            color: rgb(0, 89, 255);
+            margin:20px;
+        }
+        
+
+        
+      </style>
+    </head>
+    <body>
+        <center>
+        <h2>Interesting Information</h2>
+        <img src="healthy food.jpg" /> <br/>
+        <button onclick="HealthyFood()">Read More!</button>
+        <p id="HealthyFood-info"></p>
+        <img src="country.jpg"></p>
+        <button onclick="Crountry()">Read More!</button>
+        <p id="lion-info"></p>
+    </center>
+        <script>
+            function HealthyFood(){
+                document.getElementById("HealthyFood-info").innerHTML =
+                "Healthy food is important for a strong body and a fresh mind. It includes fruits, vegetables, whole grains, nuts, and clean water. These foods give us energy, help us grow, and protect us from diseases. Eating healthy every day helps us stay active and happy in life."
+            }
+            function country() { 
+                document.getElementById("country-info").innerHTML =
+                "A country is a place where people live together under one government. Every country has its own flag, language, and culture. Some countries are big, and some are small. People in a country work together to make it better. We should love and respect our country."
+            }
+        </script>
+
+    </body>
+
+</html>
